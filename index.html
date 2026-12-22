@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gia Lai — From Local Products to the World</title>
+<meta name="description" content="Discover Gia Lai coffee, bánh ít and bò một nắng at our student-run exhibition in Vietnam’s Central Highlands.">
+<meta name="theme-color" content="#124839"><link rel="icon" href="mark.svg">
+<link rel="preload" href="images/harvest.webp" as="image"><link rel="stylesheet" href="style.css">
+<script defer src="shop.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true"><defs>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4.5 7.5h15L21 21H3zM8.5 10V6a3.5 3.5 0 0 1 7 0v4"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M20.8 11a8.8 8.8 0 0 1-8.8 8.8 10 10 0 0 1-4.3-1L3 20.5l1.4-5A8.86 8.86 0 1 1 20.8 11Z"/><path d="M8 11.5h.25M12 11.5h.25M16 11.5h.25" stroke-width="2.5"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 0 1 15 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+</defs></svg>
+<header><div class="wrap bar">
+<a class="logo" href="#top"><img src="mark.svg" width="46" height="46" alt="">Gia Lai</a>
+<nav><a href="#products" data-en="Shop" data-vi="Sản phẩm"></a><a href="#story" data-en="Our story" data-vi="Câu chuyện"></a><button data-act="help" data-en="Ask us" data-vi="Hỏi đáp"></button></nav>
+<div class="actions"><button id="lang" data-act="lang"><svg><use href="#globe"/></svg><span>EN</span> / <span>VI</span></button>
+<button class="cart" data-act="cart"><svg><use href="#bag"/></svg><span class="cartText" data-en="Bag" data-vi="Giỏ"></span><b id="counter">0</b></button></div>
+</div></header>
+<main id="top">
+<section id="hero" aria-label="Gia Lai">
+<img class="scene" src="images/harvest.webp" alt="" fetchpriority="high">
+<div class="wrap intro"><div id="caption" aria-live="polite"></div>
+<div class="pager"><button data-act="prev"><svg class="flip"><use href="#right"/></svg></button><span id="index"></span><button data-act="next"><svg><use href="#right"/></svg></button></div>
+</div></section>
+<section id="products" class="wrap"><div class="eyebrow" data-en="THE COLLECTION" data-vi="BỘ SƯU TẬP"></div>
+<h2 data-en="Local specialties" data-vi="Đặc sản quê mình"></h2>
+<div class="grid" id="cards"></div>
+</section>
+<section id="story" class="wrap">
+<img src="images/farmer.webp" loading="lazy" alt="" width="960" height="518">
+<div><div class="eyebrow" data-en="OUR STORY" data-vi="CÂU CHUYỆN"></div>
+<h2 data-en="It started with a harvest." data-vi="Từ một mùa cà phê"></h2>
+<p data-en="The coffee trees were full, but prices kept changing. How could families in Gia Lai reach more customers? That question inspired our student team to open this online stall." data-vi="Cà phê được mùa nhưng giá cả cứ lên xuống. Làm sao để sản vật Gia Lai đến được với nhiều người hơn? Từ trăn trở ấy, nhóm học sinh chúng mình đã làm nên gian hàng này."></p>
+<p data-en="At our school fair in Pleiku, we use English to share the stories behind three foods we grew up with. Come say hello at our booth!" data-vi="Tại hội chợ trường ở Pleiku, chúng mình dùng tiếng Anh để kể câu chuyện về ba món quen thuộc từ thuở nhỏ. Mời bạn ghé thăm gian hàng nhé!"></p>
+<button class="link" data-act="help"><svg><use href="#chat"/></svg><span data-en="Ask about our products" data-vi="Hỏi về sản phẩm"></span></button>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><div class="logo"><img src="mark.svg" width="40" height="40" alt="">Gia Lai</div>
+<p>From Local Products to the World</p>
+<small data-en="Student project · Demo store with sample prices and AI illustrations. No purchases or payments." data-vi="Dự án học sinh · Cửa hàng mô phỏng với giá mẫu và hình minh họa AI. Không phát sinh giao dịch."></small></div></footer>
+<button class="bubble" data-act="help"><svg><use href="#chat"/></svg></button>
+<dialog id="panel" aria-labelledby="ptitle"></dialog>
+<div id="toast" role="status"></div>
+</body></html>
